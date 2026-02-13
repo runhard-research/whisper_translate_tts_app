@@ -1,0 +1,17 @@
+services:
+  app:
+    build: ./docker/app
+    container_name: multispeaker_app
+    volumes:
+      - .:/app
+    working_dir: /app
+    tty: true
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  voicevox:
+    image: voicevox/voicevox_engine:latest
+    container_name: multispeaker_voicevox
+    restart: unless-stopped
+    ports:
+      - "50021:50021"

@@ -1,0 +1,12 @@
+numpy<2
+av>=11.0.0
+matplotlib
+whisperx==3.2.0
+faster-whisper==1.0.0
+requests
+ffmpeg-python
+python-dotenv
+openai
+pydub
+tqdm
+rich

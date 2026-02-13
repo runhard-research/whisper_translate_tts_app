@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+
+# Work files
+work/
+
+# mp3 files
+*.mp3
+    
+# Do NOT ignore:
+# - config.yaml
+# - sent_urls.json
