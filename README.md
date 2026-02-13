@@ -35,7 +35,7 @@ Final Audio Output (MP3)
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 cd <repo-directory>
 ```
 
